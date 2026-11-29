@@ -20,20 +20,21 @@
    ============================================= */
 (function () {
   var KEY = 'refycon_consent';
+  var CLARITY_ID = 'zl7yfc3ea0';   // Microsoft Clarity: solo se carga con consentimiento de analítica
   var TEXTS = {
-    es: { msg: 'Usamos cookies de analítica (Google Analytics) para mejorar la web y de publicidad (Google Ads) para medir nuestros anuncios. Solo se activan si las aceptas.', ok: 'Aceptar', no: 'Rechazar', cfg: 'Configurar', save: 'Guardar', more: 'Política de Cookies',
-          a: 'Analítica', ad: 'Publicidad', aD: 'Saber cuántas personas visitan la web y qué páginas ven.', adD: 'Medir si nuestros anuncios de Google traen solicitudes de presupuesto.' },
-    en: { msg: 'We use analytics cookies (Google Analytics) to improve the website and advertising cookies (Google Ads) to measure our ads. They are only enabled if you accept them.', ok: 'Accept', no: 'Reject', cfg: 'Settings', save: 'Save', more: 'Cookie Policy',
+    es: { msg: 'Usamos cookies de analítica (Google Analytics y Microsoft Clarity) para mejorar la web y de publicidad (Google Ads) para medir nuestros anuncios. Solo se activan si las aceptas.', ok: 'Aceptar', no: 'Rechazar', cfg: 'Configurar', save: 'Guardar', more: 'Política de Cookies',
+          a: 'Analítica', ad: 'Publicidad', aD: 'Saber cuántas personas visitan la web, qué páginas ven y cómo navegan por ellas.', adD: 'Medir si nuestros anuncios de Google traen solicitudes de presupuesto.' },
+    en: { msg: 'We use analytics cookies (Google Analytics and Microsoft Clarity) to improve the website and advertising cookies (Google Ads) to measure our ads. They are only enabled if you accept them.', ok: 'Accept', no: 'Reject', cfg: 'Settings', save: 'Save', more: 'Cookie Policy',
           a: 'Analytics', ad: 'Advertising', aD: 'How many people visit the website and which pages they view.', adD: 'Whether our Google ads bring in quote requests.' },
-    fr: { msg: 'Nous utilisons des cookies d’analyse (Google Analytics) pour améliorer le site et des cookies publicitaires (Google Ads) pour mesurer nos annonces. Ils ne sont activés que si vous les acceptez.', ok: 'Accepter', no: 'Refuser', cfg: 'Paramétrer', save: 'Enregistrer', more: 'Politique de cookies',
+    fr: { msg: 'Nous utilisons des cookies d’analyse (Google Analytics et Microsoft Clarity) pour améliorer le site et des cookies publicitaires (Google Ads) pour mesurer nos annonces. Ils ne sont activés que si vous les acceptez.', ok: 'Accepter', no: 'Refuser', cfg: 'Paramétrer', save: 'Enregistrer', more: 'Politique de cookies',
           a: 'Analyse', ad: 'Publicité', aD: 'Combien de personnes visitent le site et quelles pages elles consultent.', adD: 'Si nos annonces Google génèrent des demandes de devis.' },
-    de: { msg: 'Wir verwenden Analyse-Cookies (Google Analytics), um die Website zu verbessern, und Werbe-Cookies (Google Ads), um unsere Anzeigen zu messen. Sie werden nur aktiviert, wenn Sie zustimmen.', ok: 'Akzeptieren', no: 'Ablehnen', cfg: 'Einstellungen', save: 'Speichern', more: 'Cookie-Richtlinie',
+    de: { msg: 'Wir verwenden Analyse-Cookies (Google Analytics und Microsoft Clarity), um die Website zu verbessern, und Werbe-Cookies (Google Ads), um unsere Anzeigen zu messen. Sie werden nur aktiviert, wenn Sie zustimmen.', ok: 'Akzeptieren', no: 'Ablehnen', cfg: 'Einstellungen', save: 'Speichern', more: 'Cookie-Richtlinie',
           a: 'Analyse', ad: 'Werbung', aD: 'Wie viele Personen die Website besuchen und welche Seiten sie ansehen.', adD: 'Ob unsere Google-Anzeigen Angebotsanfragen bringen.' },
-    it: { msg: 'Utilizziamo cookie di analisi (Google Analytics) per migliorare il sito e cookie pubblicitari (Google Ads) per misurare i nostri annunci. Vengono attivati solo se li accetti.', ok: 'Accetta', no: 'Rifiuta', cfg: 'Impostazioni', save: 'Salva', more: 'Cookie Policy',
+    it: { msg: 'Utilizziamo cookie di analisi (Google Analytics e Microsoft Clarity) per migliorare il sito e cookie pubblicitari (Google Ads) per misurare i nostri annunci. Vengono attivati solo se li accetti.', ok: 'Accetta', no: 'Rifiuta', cfg: 'Impostazioni', save: 'Salva', more: 'Cookie Policy',
           a: 'Analisi', ad: 'Pubblicità', aD: 'Quante persone visitano il sito e quali pagine vedono.', adD: 'Se i nostri annunci Google portano richieste di preventivo.' },
-    nl: { msg: 'We gebruiken analytische cookies (Google Analytics) om de website te verbeteren en advertentiecookies (Google Ads) om onze advertenties te meten. Ze worden alleen geactiveerd als u ze accepteert.', ok: 'Accepteren', no: 'Weigeren', cfg: 'Instellingen', save: 'Opslaan', more: 'Cookiebeleid',
+    nl: { msg: 'We gebruiken analytische cookies (Google Analytics en Microsoft Clarity) om de website te verbeteren en advertentiecookies (Google Ads) om onze advertenties te meten. Ze worden alleen geactiveerd als u ze accepteert.', ok: 'Accepteren', no: 'Weigeren', cfg: 'Instellingen', save: 'Opslaan', more: 'Cookiebeleid',
           a: 'Analyse', ad: 'Advertenties', aD: 'Hoeveel mensen de website bezoeken en welke pagina’s ze bekijken.', adD: 'Of onze Google-advertenties offerteaanvragen opleveren.' },
-    ru: { msg: 'Мы используем аналитические файлы cookie (Google Analytics) для улучшения сайта и рекламные (Google Ads) для оценки нашей рекламы. Они включаются только с вашего согласия.', ok: 'Принять', no: 'Отклонить', cfg: 'Настроить', save: 'Сохранить', more: 'Политика cookie',
+    ru: { msg: 'Мы используем аналитические файлы cookie (Google Analytics и Microsoft Clarity) для улучшения сайта и рекламные (Google Ads) для оценки нашей рекламы. Они включаются только с вашего согласия.', ok: 'Принять', no: 'Отклонить', cfg: 'Настроить', save: 'Сохранить', more: 'Политика cookie',
           a: 'Аналитика', ad: 'Реклама', aD: 'Сколько людей посещают сайт и какие страницы смотрят.', adD: 'Приносит ли наша реклама Google заявки.' }
   };
 
@@ -72,13 +73,28 @@
       }
     });
   }
+  var clarityLoaded = false;
+  function loadClarity() {
+    if (clarityLoaded || !CLARITY_ID) return;
+    clarityLoaded = true;
+    (function (c, l, a, r, i, t, y) {
+      c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+      t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+      y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', CLARITY_ID);
+    window.clarity('consent');
+  }
   function apply(o) {
     var ad = o.ad ? 'granted' : 'denied';
     gtagSafe('consent', 'update', {
       analytics_storage: o.a ? 'granted' : 'denied',
       ad_storage: ad, ad_user_data: ad, ad_personalization: ad
     });
-    if (!o.a) deleteCookies(/^(_ga|_gid$)/);
+    if (o.a) loadClarity();
+    if (!o.a) {
+      deleteCookies(/^(_ga|_gid$|_clck|_clsk|CLID|MUID)/);
+      if (clarityLoaded && window.clarity) window.clarity('consent', false);
+    }
     if (!o.ad) deleteCookies(/^(_gcl_|_gac_)/);
   }
 
