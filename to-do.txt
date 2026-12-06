@@ -18,6 +18,23 @@ Responsable:  (Claude) lo hace Claude en el repo  |  (Tú) lo haces tú fuera de
 REGISTRO DE CAMBIOS HECHOS
 ------------------------------------------------------------------------------
 
+## 2026-12-06 - Primer cliente cerrado + página de impermeabilización
+Cliente del 20/11 (Daisy, Bélgica, vino por Google Ads): visita hecha, obra cerrada, empieza en FEBRERO.
+Presupuesto de impermeabilización de terraza conseguido por otra vía (no por la web).
+Ads 29/11-5/12: 30 clics, 418 impresiones, 57,52 €, CPC medio 1,92 €. Sigue limitada por el CPC de 2 €.
+Meta: 2-3 proyectos más antes de valorar pausar Ads.
+[x] (Claude) Nueva página servicios/impermeabilizacion-terrazas.html (formulario, WhatsApp,
+    señales de filtración, sistemas, FAQ con FAQPage, Service y Breadcrumb). Enlazada en menú,
+    menú móvil y pie de todas las páginas en español y en la portada. Añadida al sitemap (38 URLs).
+[ ] (Tú) Search Console: pedir indexación de /servicios/impermeabilizacion-terrazas.html
+[ ] (Tú) Google Ads: grupo nuevo "ES Impermeabilización" con URL final la página nueva.
+    Palabras (concordancia de frase): "impermeabilizar terraza", "impermeabilización terrazas
+    marbella", "impermeabilizacion terraza", "goteras terraza", "filtraciones terraza".
+[ ] (Tú) Perfil de Google: añadir servicio "Impermeabilización de terrazas".
+[ ] (Tú) Fotos antes/durante/después de la terraza (y de la obra de Daisy en febrero) para proyecto y posts.
+[ ] (Tú) Reseñas: pedirlas ya a clientes anteriores; a Daisy y al de la terraza al acabar.
+[ ] (Tú) Ads: NO pausar todavía. Revisar a mediados de diciembre; pausar 20/12-6/1 y relanzar en enero.
+
 ## 2026-11-29 - Microsoft Clarity (por qué no contactan los visitantes)
 Ads 22-28/11: 36 clics, 434 impresiones, 76,74 €, CPC medio 2,13 €, 0 contactos nuevos.
 Aviso "limitada por la estrategia de puja" (límite de CPC en 2 €).

@@ -165,6 +165,12 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://www.refyconpro.com/servicios/urgencias.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.refyconpro.com/en/emergency-repairs.html"/>
   </url>
+  <url>
+    <loc>https://www.refyconpro.com/servicios/impermeabilizacion-terrazas.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
   <!-- Páginas de Zonas -->
   <url>
