@@ -18,6 +18,17 @@ Responsable:  (Claude) lo hace Claude en el repo  |  (Tú) lo haces tú fuera de
 REGISTRO DE CAMBIOS HECHOS
 ------------------------------------------------------------------------------
 
+## 2026-12-08 - Nuevo contacto por la web + Ads EN PAUSA
+Nuevo presupuesto por el formulario de contacto: casa casi nueva de 75 m2 con parcela de 400 m2.
+Visita hecha; presupuesto pendiente de cerrar.
+Carga de trabajo actual: obra en curso (anterior), obra de febrero (Daisy, vino por Ads),
+terraza (vino por libre) y este presupuesto. Suficiente por ahora.
+[x] (Tú) Campaña de Google Ads PAUSADA hasta cerrar los presupuestos pendientes.
+    Al reactivar: revisar términos de búsqueda, mantener las negativas de empleo, valorar
+    el CPC de 2,50 € y el grupo "ES Impermeabilización".
+[ ] (Tú) Mientras tanto (gratis): reseñas en Google de clientes, fotos de las obras,
+    publicaciones en Instagram y Facebook, renovar Milanuncios.
+
 ## 2026-12-06 - Primer cliente cerrado + página de impermeabilización
 Cliente del 20/11 (Daisy, Bélgica, vino por Google Ads): visita hecha, obra cerrada, empieza en FEBRERO.
 Presupuesto de impermeabilización de terraza conseguido por otra vía (no por la web).
